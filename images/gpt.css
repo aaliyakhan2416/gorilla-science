@@ -1,0 +1,277 @@
+/* ================= RESET ================= */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:black;
+  color:white;
+  font-family:sans-serif;
+  overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+.nav{
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:70px;
+  padding:0 24px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  z-index:100;
+  background:rgba(0,0,0,.6);
+  backdrop-filter:blur(6px);
+}
+
+#lo{
+  width:60px;
+  height:60px;
+}
+
+.btn-group,
+.btn-s{
+  display:flex;
+  gap:10px;
+}
+
+button{
+  border:none;
+  cursor:pointer;
+  padding:8px 16px;
+  border-radius:20px;
+  font-weight:800;
+}
+
+#w,#a,#c{
+  background:black;
+  color:gray;
+}
+
+#support{
+  background:#03F100;
+  color:black;
+}
+
+#subs{
+  background:yellow;
+}
+
+/* ================= HERO ================= */
+.media{
+  height:100vh;
+  position:relative;
+}
+
+#v1{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+#text{
+  position:absolute;
+  top:110px;
+  left:50%;
+  transform:translateX(-50%);
+  width:320px;
+}
+
+#man{
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  height:420px;
+}
+
+#disc{
+  position:absolute;
+  bottom:140px;
+  left:50%;
+  transform:translateX(-50%);
+  width:140px;
+  animation:bounce 3s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{transform:translate(-50%,0);}
+  50%{transform:translate(-50%,20px);}
+}
+
+/* ================= SECTION 2 ================= */
+.media2{
+  padding:80px 20px;
+  text-align:center;
+}
+
+.media2 pre{
+  font-size:42px;
+  font-weight:900;
+  line-height:1.1;
+}
+
+.s1{color:#03F100;}
+.s2{color:yellow;}
+.s3{color:red;}
+
+/* ================= SECTION 3 ================= */
+.sec3{
+  background:yellow;
+  color:black;
+  padding:70px 20px;
+  text-align:center;
+}
+
+#gtext,#stext{
+  font-size:140px;
+  font-weight:900;
+  white-space:nowrap;
+}
+
+#robot{
+  height:350px;
+  margin:30px auto;
+}
+
+#text1,#text2{
+  font-weight:900;
+  margin:20px 0;
+}
+
+.b3{
+  margin-top:20px;
+  background:yellow;
+}
+
+/* ================= EXTRA ================= */
+.extra{
+  background:black;
+  padding:70px 20px;
+}
+
+#gp{
+  font-size:180px;
+  color:#1f1f1f;
+  white-space:nowrap;
+  animation:slide 25s linear infinite;
+}
+
+@keyframes slide{
+  from{transform:translateX(0);}
+  to{transform:translateX(-60%);}
+}
+
+.extrap{
+  font-size:38px;
+  font-weight:900;
+}
+
+#gs{color:yellow;}
+
+/* ================= CARDS ================= */
+.cards-slides{
+  margin-top:40px;
+  overflow-x:auto;
+}
+
+.cards{
+  display:flex;
+  gap:20px;
+}
+
+.card{
+  min-width:300px;
+  background:black;
+}
+
+.card img{
+  width:100%;
+}
+
+.cardbottom{
+  padding:12px;
+}
+
+#title{
+  font-size:18px;
+  font-weight:800;
+}
+
+#titlespan{
+  color:yellow;
+}
+
+/* ================= DONATE ================= */
+.sec4{
+  padding:90px 20px;
+  text-align:center;
+}
+
+#donate-heading{
+  width:280px;
+}
+
+#donate-text{
+  margin:20px 0;
+}
+
+#b4{
+  background:yellow;
+}
+
+/* ================= FOOTER ================= */
+footer{
+  padding:70px 20px;
+  text-align:center;
+}
+
+#footer-logo{
+  width:50px;
+  margin-bottom:10px;
+}
+
+.footer-option{
+  margin-top:20px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+}
+
+/* ================= MOBILE ================= */
+@media(max-width:768px){
+
+  .btn-group,
+  .btn-s{
+    display:none;
+  }
+
+  #text{
+    width:220px;
+  }
+
+  #man{
+    height:260px;
+  }
+
+  .media2 pre{
+    font-size:24px;
+  }
+
+  #gtext,#stext{
+    font-size:70px;
+  }
+
+  .extrap{
+    font-size:24px;
+  }
+
+  .cards{
+    gap:14px;
+  }
+
+}
